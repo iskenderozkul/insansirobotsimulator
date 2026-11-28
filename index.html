@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>İnsansı Robot Simülatörü — İnsan Anatomisi Tarzı 3D Bileşen Gezgini</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header id="topbar">
+        <div class="brand">
+          <span class="logo">⚙️</span>
+          <div>
+            <h1>İnsansı Robot Simülatörü</h1>
+            <p class="subtitle">İnsan anatomisi tarzı · tıkla, öğren, patlat · 3D detay</p>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <button id="btn-anatomy" class="chip" title="Anatomik isimleri göster/gizle">🦴 Anatomi</button>
+          <button id="btn-skeleton" class="chip" title="İskelet katmanı">🦴 İskelet</button>
+          <button id="btn-cables" class="chip active" title="Kabloları göster/gizle">🔌 Kablolar</button>
+          <button id="btn-can" class="chip active" title="CAN hattını göster/gizle">📡 CAN</button>
+          <button id="btn-explode" class="chip" title="Eklem iç yapısını patlat">💥 Patlat</button>
+          <button id="btn-reset" class="chip" title="Görünümü sıfırla">🎯 Sıfırla</button>
+          <button id="btn-jointlab" class="chip" title="Eklem laboratuvarı">🔬 Eklem Lab</button>
+        </div>
+      </header>
+
+      <main>
+        <aside id="sidebar">
+          <div class="sidebar-section">
+            <h2>Eklemler</h2>
+            <div id="joint-list"></div>
+          </div>
+          <div class="sidebar-section">
+            <h2>Bileşen Türleri</h2>
+            <div id="component-list"></div>
+          </div>
+        </aside>
+
+        <section id="viewport">
+          <canvas id="scene"></canvas>
+          <div id="labels"></div>
+          <div id="hud">
+            <span id="hud-mode">İnsanoid · tam vücut</span>
+          </div>
+          <div id="tooltip"></div>
+        </section>
+
+        <aside id="infopanel">
+          <div class="panel-placeholder">
+            <h2>Bileşen Bilgisi</h2>
+            <p>Sahnedeki herhangi bir parçaya (eklem, motor, redüktör, encoder, sürücü, sensör, kablo, fren, CAN düğümü…) tıkla.</p>
+            <p class="muted">Ne işe yaradığını ve teknik detaylarını burada göreceksin.</p>
+          </div>
+        </aside>
+      </main>
+
+      <footer id="bottombar">
+        <span class="muted">Sol tık: seç · Sürükle: döndür · Tekerlek: zoom · Sağ tık: kaydır</span>
+        <span id="stats" class="muted"></span>
+      </footer>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
